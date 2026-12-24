@@ -1,0 +1,7 @@
+{
+ "name": "strike1v1",
+ "version": "1.0.0",
+ "scripts": { "start": "node server.js" },
+ "dependencies": { "ws": "8.18.0" },
+ "engines": { "node": ">=18" }
+}
